@@ -1,4 +1,5 @@
-Period: - once o
+Period:
+- once o
 - secondly s
 - minutely i
 - houerly h
@@ -6,19 +7,26 @@ Period: - once o
 - weekly w
 - monthly m
 - yearly y
-startDate: 20150101
+
+startDate:
+20150101
 time: 1330;1520;1930;**30;*305;HHmm
-weekdays: - Monday mon
+
+weekdays: 
+- Monday mon
 - Tuesday tue
 - Wednesday wed
 - Thursday thu
 - Friday fri
 - Saturday sat
 - Sunday sun
-daysOfMonth: - specific day 01-31
+
+daysOfMonth:
+- specific day 01-31
 - last Of month -1
 
-Months: - January jan
+Months:
+- January jan
 - February feb
 - March mar
 - April apr
@@ -30,7 +38,9 @@ Months: - January jan
 - October oct
 - November nov
 - December dec
-Ocurrance: - nthYear 00-99
+
+Ocurrance:
+- nthYear 00-99
 - nthMonth 00-99
 - nthWeek 00-99
 - nthDay 00-99
